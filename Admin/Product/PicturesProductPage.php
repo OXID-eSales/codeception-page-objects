@@ -19,7 +19,7 @@ class PicturesProductPage extends Page
 
     private string $uploadInput = '#product-media-uploads-file-input';
     private string $uploadGrid = '.uploads .grid';
-    private string $uploadImageCard = '%s .item:nth-of-type(%d)';
+    private string $uploadImageCard = '%s div.item:nth-of-type(%d)';
     private string $uploadImg = '%s img';
     private string $uploadedImgOverlay = '%s .overlay';
     private string $uploadedImgThumbButton = '%s .set-thumb';
